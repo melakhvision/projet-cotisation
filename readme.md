@@ -16,7 +16,7 @@ sudo apt install -y software-properties-common
 sudo add-apt-repository ppa:ondrej/php -y
 sudo apt update
 
-# Installation de PHP 8.2 et des extensions courantes nécessaires
+# Installation de PHP 8.2 et des extensions courantes nécessairess
 sudo apt install -y php8.2 php8.2-cli php8.2-common php8.2-mbstring php8.2-xml
 
 # Lancer ensuite le serveur de test depuis le dossier du projet dans projet-cotisation :
