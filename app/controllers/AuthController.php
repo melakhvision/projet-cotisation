@@ -28,7 +28,7 @@ class AuthController extends BaseController {
         }
 
         $csrfToken = $this->generateCsrfToken();
-        $this->render('auth/login', compact('csrfToken'), false); // Rendu de la vue de connexion sans layout
+        $this->render('auth/login', compact('csrfToken')); // Rendu de la vue de connexion avec layout
     }
 
     public function inscription() {
@@ -60,7 +60,7 @@ class AuthController extends BaseController {
         }
 
         $csrfToken = $this->generateCsrfToken();
-        $this->render('auth/inscription', compact('csrfToken'), false); // Rendu sans layout
+        $this->render('auth/inscription', compact('csrfToken')); // Rendu avec layout
     }
 
     public function logout() {
